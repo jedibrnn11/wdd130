@@ -1,10 +1,11 @@
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    background-color: #192d22;
+    background: #192d22;
     font-family: Georgia, 'Times New Roman', serif;
 }
 
@@ -13,7 +14,7 @@ a {
 }
 
 .site-header {
-    background-color: #142d25;
+    background: #142d25;
     border-top: 4px solid #c7a05a;
     border-bottom: 4px solid #c7a05a;
     padding: 12px 4%;
@@ -23,8 +24,7 @@ a {
     gap: 25px;
 }
 
-.brand,
-.footer-brand {
+.brand, .footer-brand {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -33,13 +33,8 @@ a {
     white-space: nowrap;
 }
 
-.brand {
-    font-size: 38px;
-}
-
-.brand img {
-    width: 62px;
-}
+.brand { font-size: 38px; }
+.brand img { width: 62px; }
 
 .site-header nav {
     display: flex;
@@ -72,9 +67,7 @@ a {
 
 .hero {
     height: 405px;
-    background-image: url("images/hero.jpg");
-    background-size: cover;
-    background-position: center;
+    background: url("images/hero.jpg") center / cover;
     position: relative;
     border-bottom: 5px solid #c7a05a;
 }
@@ -125,7 +118,7 @@ a {
 
 .gold-button {
     display: inline-block;
-    background-color: #e6b650;
+    background: #e6b650;
     color: #382208;
     border: 3px solid #80531b;
     border-radius: 6px;
@@ -134,35 +127,11 @@ a {
     font-weight: bold;
 }
 
-.gold-button:hover {
-    background-color: #ffdc81;
-}
-
-.gold-button span {
-    margin-left: 10px;
-}
+.gold-button:hover { background: #ffdc81; }
+.gold-button span { margin-left: 10px; }
 
 .features {
-    background-image: url("images/questpaper.jpg");
-    background-size: cover;
-    background-position: center;
-    border: 5px solid #b48a43;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    padding: 24px 3%;
-    text-align: center;
-}
-
-.feature {
-    color: #33220e;
-    padding: 0 18px;
-}
-
-
-.features {
-    background-image: url("images/questpaper.jpg");
-    background-size: cover;
-    background-position: center;
+    background: url("images/questpaper.jpg") center / cover;
     border: 5px solid #b48a43;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -175,9 +144,7 @@ a {
     padding: 0 12px;
 }
 
-.feature+.feature {
-    border-left: 1px solid #ad8954;
-}
+.feature + .feature { border-left: 1px solid #ad8954; }
 
 .feature img {
     width: 175px;
@@ -199,7 +166,7 @@ a {
 
 .next-quest {
     max-width: 1400px;
-    background-color: #1d3528;
+    background: #1d3528;
     border: 5px solid #bf9250;
     border-radius: 9px;
     margin: 35px auto;
@@ -218,9 +185,7 @@ a {
     border-radius: 6px;
 }
 
-.next-text {
-    color: #fff2d2;
-}
+.next-text { color: #fff2d2; }
 
 .next-text h2 {
     color: #f0d6a6;
@@ -241,7 +206,7 @@ a {
 }
 
 footer {
-    background-color: #2a251c;
+    background: #2a251c;
     border-top: 4px solid #b79156;
     padding: 10px 2%;
     display: flex;
@@ -250,35 +215,18 @@ footer {
     gap: 10px;
 }
 
-.footer-brand {
-    font-size: 28px;
-}
+.footer-brand { font-size: 28px; }
+.footer-brand img { width: 65px; }
 
-.footer-brand img {
-    width: 65px;
-}
-
-footer nav,
-.social-icons {
+footer nav, .social-icons {
     display: flex;
     align-items: center;
-    gap: 15px;
 }
 
-footer nav a {
-    color: #fff1d1;
-    font-size: 16px;
-}
-
-footer nav a:hover {
-    color: #f1c574;
-}
-
-.social-icons {
-    display: flex;
-    align-items: center;
-    gap: 3px;
-}
+footer nav { gap: 15px; }
+footer nav a { color: #fff1d1; font-size: 16px; }
+footer nav a:hover { color: #f1c574; }
+.social-icons { gap: 3px; }
 
 .social-icons img {
     width: 50px;
@@ -287,15 +235,12 @@ footer nav a:hover {
 }
 
 @media (max-width: 800px) {
-
-    .site-header,
-    footer {
+    .site-header, footer {
         flex-direction: column;
         text-align: center;
     }
 
-    .site-header nav,
-    footer nav {
+    .site-header nav, footer nav {
         flex-wrap: wrap;
         justify-content: center;
     }
@@ -305,25 +250,14 @@ footer nav a:hover {
         padding-right: 3%;
     }
 
-    .hero h1 {
-        font-size: 36px;
-    }
+    .hero h1 { font-size: 36px; }
+    .features, .next-quest { grid-template-columns: 1fr; }
+    .feature { padding: 18px 0; }
 
-    .features,
-    .next-quest {
-        grid-template-columns: 1fr;
-    }
-
-    .feature {
-        padding: 18px 0;
-    }
-
-    .feature+.feature {
+    .feature + .feature {
         border-left: none;
         border-top: 1px solid #ad8954;
     }
 
-    .next-quest {
-        margin: 20px;
-    }
+    .next-quest { margin: 20px; }
 }
