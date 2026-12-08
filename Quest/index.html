@@ -9,66 +9,95 @@
 </head>
 <body>
 
-    <header>
-        <a class="logo" href="index.html">
-            <img src="images/starbook.jpg" alt="QuestLog logo">
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/starbook.png" alt="QuestLog compass logo">
             <span>QuestLog</span>
         </a>
 
         <nav>
-            <a href="index.html">Home</a>
-            <a href="quest-journal.html">Quest Journal</a>
-            <a href="achievements.html">Achievements</a>
-            <a href="profile.html">Profile</a>
+            <a class="active" href="index.html">
+                <img src="images/nav_home.png" alt="">
+                Home
+            </a>
+            <a href="quest-journal.html">
+                <img src="images/nav_book.png" alt="">
+                Quest Journal
+            </a>
+            <a href="achievements.html">
+                <img src="images/nav_trophy.png" alt="">
+                Achievements
+            </a>
+            <a href="profile.html">
+                <img src="images/nav_profile.png" alt="">
+                Profile
+            </a>
         </nav>
     </header>
 
     <main>
 
         <section class="hero">
-            <img class="character" src="images/linkperson.jpg" alt="Adventurer looking at the kingdom">
 
-            <div class="hero-text">
+            <img class="adventurer" src="images/linkperson.png" alt="Adventurer overlooking a kingdom">
+
+            <div class="hero-content">
                 <h1>Welcome to QuestLog!</h1>
-                <img class="hero-star" src="images/brightstar.jpg" alt="">
+
+                <div class="hero-decoration">
+                    <span></span>
+                    <img src="images/brightstar.png" alt="">
+                    <span></span>
+                </div>
+
                 <h2>Turn your life into an adventure.</h2>
-                <a class="button" href="quest-journal.html">Start Your Journey</a>
+
+                <a class="gold-button" href="quest-journal.html">
+                    Start Your Journey <span>❯</span>
+                </a>
             </div>
+
         </section>
 
         <section class="features">
 
-            <div class="feature">
-                <img src="images/quest.jpg" alt="Quest scroll">
+            <article class="feature">
+                <img src="images/quest.png" alt="Quest scroll">
                 <h2>Track Your Quests</h2>
                 <p>Turn daily tasks into exciting quests!</p>
-            </div>
+            </article>
 
-            <div class="feature middle">
-                <img src="images/diamond.jpg" alt="Golden XP crystal">
+            <article class="feature">
+                <img src="images/diamond.png" alt="Golden XP crystal">
                 <h2>Earn XP</h2>
                 <p>Complete quests and level up your character!</p>
-            </div>
+            </article>
 
-            <div class="feature">
-                <img src="images/trophy.jpg" alt="Golden trophy">
+            <article class="feature">
+                <img src="images/trophy.png" alt="Golden trophy">
                 <h2>Unlock Achievements</h2>
                 <p>Reach milestones and show off your progress!</p>
-            </div>
+            </article>
 
         </section>
 
         <section class="next-quest">
 
-            <img class="quest-image" src="images/glowportal.jpg" alt="Glowing adventure portal">
+            <img class="portal" src="images/glowportal.jpg" alt="Glowing portal in a fantasy landscape">
 
-            <div class="quest-text">
+            <div class="next-text">
                 <h2>Ready for Your Next Quest?</h2>
 
-                <p>Create your account and start tracking your goals,
-                    earning XP, and becoming the ultimate quest master!</p>
+                <p>
+                    Create your account and start tracking your goals,
+                    earning XP, and becoming the ultimate quest master!
+                </p>
 
-                <a class="button" href="profile.html">Join Now</a>
+                <a class="gold-button" href="profile.html">
+                    Join Now <span>❯</span>
+                </a>
+
+                <img class="crest" src="images/trianglewings.png" alt="">
             </div>
 
         </section>
@@ -77,8 +106,8 @@
 
     <footer>
 
-        <a class="logo" href="index.html">
-            <img src="images/trianglewings.jpg" alt="QuestLog emblem">
+        <a class="footer-brand" href="index.html">
+            <img src="images/trianglewings.png" alt="QuestLog emblem">
             <span>QuestLog</span>
         </a>
 
@@ -89,7 +118,11 @@
             <a href="profile.html">Profile</a>
         </nav>
 
-        <p>&copy; 2026 QuestLog</p>
+        <div class="social-icons">
+            <img src="images/discord.png" alt="Discord">
+            <img src="images/youtube.png" alt="YouTube">
+            <img src="images/controller.png" alt="Game controller">
+        </div>
 
     </footer>
 
