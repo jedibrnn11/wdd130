@@ -1,11 +1,10 @@
-
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    background-color: #223327;
+    background-color: #192d22;
     font-family: Georgia, 'Times New Roman', serif;
 }
 
@@ -15,93 +14,113 @@ a {
 
 .site-header {
     background-color: #142d25;
-    border: 5px solid #c7a05a;
-    padding: 10px 30px;
+    border-top: 4px solid #c7a05a;
+    border-bottom: 4px solid #c7a05a;
+    padding: 12px 4%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand,
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #edc675;
+    font-weight: bold;
+    white-space: nowrap;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #edc675;
-    font-size: 40px;
-    font-weight: bold;
+    font-size: 38px;
 }
 
 .brand img {
-    width: 65px;
+    width: 62px;
 }
 
 .site-header nav {
     display: flex;
-    gap: 25px;
+    align-items: center;
+    gap: 18px;
 }
 
 .site-header nav a {
-    color: #f8e6b7;
-    font-size: 18px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
+    color: #f8e6b7;
+    font-size: 19px;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
 }
 
 .site-header nav img {
-    width: 30px;
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
 }
 
-.site-header nav a:hover {
+.site-header nav a:hover,
+.site-header nav .active {
     color: #f2c56b;
+    border-bottom-color: #c7a05a;
 }
 
 .hero {
+    height: 405px;
     background-image: url("images/hero.jpg");
     background-size: cover;
     background-position: center;
-    height: 420px;
     position: relative;
-    text-align: center;
     border-bottom: 5px solid #c7a05a;
 }
 
 .adventurer {
     position: absolute;
-    width: 260px;
+    width: 235px;
     bottom: 0;
     left: 4%;
 }
 
 .hero-content {
-    padding-top: 50px;
-    margin-left: 20%;
+    margin-left: 26%;
+    padding: 48px 5% 0 0;
+    text-align: center;
     color: #261b0d;
 }
 
 .hero h1 {
-    font-size: 55px;
+    font-size: 50px;
     margin: 0;
+    line-height: 1.2;
 }
 
 .hero h2 {
-    font-size: 28px;
+    font-size: 26px;
+    margin: 14px 0 24px;
 }
 
 .hero-decoration {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    margin-top: 10px;
 }
 
 .hero-decoration span {
-    width: 150px;
+    width: 130px;
     border-top: 2px solid #b88c44;
 }
 
 .hero-decoration img {
-    width: 50px;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
 }
 
 .gold-button {
@@ -109,9 +128,9 @@ a {
     background-color: #e6b650;
     color: #382208;
     border: 3px solid #80531b;
-    border-radius: 8px;
-    padding: 12px 25px;
-    font-size: 22px;
+    border-radius: 6px;
+    padding: 12px 28px;
+    font-size: 21px;
     font-weight: bold;
 }
 
@@ -119,58 +138,84 @@ a {
     background-color: #ffdc81;
 }
 
+.gold-button span {
+    margin-left: 10px;
+}
+
 .features {
     background-image: url("images/questpaper.jpg");
     background-size: cover;
     background-position: center;
-    border: 6px solid #b48a43;
+    border: 5px solid #b48a43;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    padding: 30px 15px;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 24px 3%;
     text-align: center;
 }
 
 .feature {
-    padding: 15px;
     color: #33220e;
+    padding: 0 18px;
+}
+
+
+.features {
+    background-image: url("images/questpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #b48a43;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px 3% 16px;
+    text-align: center;
+}
+
+.feature {
+    color: #33220e;
+    padding: 0 12px;
+}
+
+.feature+.feature {
+    border-left: 1px solid #ad8954;
 }
 
 .feature img {
-    width: 135px;
-    height: 135px;
+    width: 175px;
+    height: 110px;
     object-fit: contain;
 }
 
 .feature h2 {
-    font-size: 27px;
-    margin-bottom: 10px;
+    font-size: 25px;
+    margin: 4px 0 6px;
 }
 
 .feature p {
-    font-size: 20px;
-    line-height: 1.4;
-}
-
-.feature + .feature {
-    border-left: 2px solid #ad8954;
+    font-size: 18px;
+    line-height: 1.2;
+    margin: 0 auto;
+    max-width: 350px;
 }
 
 .next-quest {
+    max-width: 1400px;
     background-color: #1d3528;
-    border: 6px solid #bf9250;
-    border-radius: 10px;
-    margin: 30px;
-    padding: 25px;
+    border: 5px solid #bf9250;
+    border-radius: 9px;
+    margin: 35px auto;
+    padding: 28px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 35px;
+    gap: 40px;
 }
 
 .portal {
     width: 100%;
-    border: 5px solid #caa45c;
-    border-radius: 8px;
+    height: 285px;
+    object-fit: cover;
+    border: 4px solid #caa45c;
+    border-radius: 6px;
 }
 
 .next-text {
@@ -180,49 +225,49 @@ a {
 .next-text h2 {
     color: #f0d6a6;
     font-size: 32px;
+    margin: 0 0 16px;
 }
 
 .next-text p {
-    font-size: 20px;
+    font-size: 19px;
     line-height: 1.5;
+    margin: 0 0 22px;
 }
 
 .crest {
-    width: 100px;
+    width: 90px;
     display: block;
     margin-left: auto;
 }
 
 footer {
     background-color: #2a251c;
-    border-top: 5px solid #b79156;
-    padding: 20px;
+    border-top: 4px solid #b79156;
+    padding: 10px 2%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    justify-content: space-between;
+    gap: 10px;
 }
 
 .footer-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #edc675;
-    font-size: 30px;
-    font-weight: bold;
+    font-size: 28px;
 }
 
 .footer-brand img {
     width: 65px;
 }
 
-footer nav {
+footer nav,
+.social-icons {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 15px;
 }
 
 footer nav a {
     color: #fff1d1;
+    font-size: 16px;
 }
 
 footer nav a:hover {
@@ -231,9 +276,54 @@ footer nav a:hover {
 
 .social-icons {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 3px;
 }
 
 .social-icons img {
-    width: 35px;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+@media (max-width: 800px) {
+
+    .site-header,
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .site-header nav,
+    footer nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content {
+        margin-left: 23%;
+        padding-right: 3%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .features,
+    .next-quest {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        padding: 18px 0;
+    }
+
+    .feature+.feature {
+        border-left: none;
+        border-top: 1px solid #ad8954;
+    }
+
+    .next-quest {
+        margin: 20px;
+    }
 }
