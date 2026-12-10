@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuestLog | Quest Journal</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <!-- AI helped me find these social media images -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="menu">
+            <img class="logo" src="images/questlog-logo-emblem.png" alt="">
+            <h1>QuestLog</h1>
+            <div class="nav-links">
+                <a href="#"><img class="nav-logos" src="images/icon-home.png" alt="Home Logo"> Home</a>
+                <a href="#"><img class="nav-logos" src="images/icon-journal.png" alt="Journal Logo">Quest Journal</a>
+                <a href="#"><img src="images/icon-trophy.png" alt="Trophy Icon" class="nav-logos">Achievements</a>
+                <a href="#"><img src="images/icon-profile.png" alt="Profile Icon" class="nav=logos">Profile</a>
+            </div>
+        </nav>
+        <div class="title-box">
+            <h2>Your Quest Journal</h2>
+            <p>Track your quests, complete your goals, and earn rewards!</p>
+        </div>  
+        <!-- <img class="background-img" src="images/hero-castle.png" alt="Fictional Castle"> -->
+    </header>
+    <main class="container">
+       
+        <section class="task-links">
+            <a href="#"><img src="images/icon-star.png" alt="" class="left-img">Active Quests</a>
+            <a href="#"><img src="images/icon-check.png" alt="" class="left-img">Completed Quests</a>
+            <a href="#"><img src="images/icon-chart.png" alt="" class="left-img">All Quests</a>
+            <a href="#" class="right-img"><img src="images/icon-plus.png" alt="" >Add New Quest</a>
+        </section>
+        <section class="tasks">
+            <div class="quest-card">
+                <img class="quest-shield" src="images/quest-shield-book.png" alt="Book Logo">
+                <div class="quest-info">
+                    <h2 class="task-title">Finish Math Homework</h2>
+                    <p>Complete your math homework for this week</p>
+                    <div class="quest-meta">
+                        <span class="difficulty"><img src="images/icon-difficulty-easy.png" alt="">Easy</span>
+                        <span>|</span>
+                        <span><img src="images/icon-xp-star.png" alt="">50 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check">
+                <div class="quest-due">
+                    <img src="images/icon-calendar.png" alt="">
+                    Due: Apr 25
+                </div>
+            </div>
+            <div class="quest-card">
+                <img class="quest-shield" src="images/quest-shield-dumbbell.png" alt="Book Logo">
+                <div class="quest-info">
+                    <h2 class="task-title">Exercise for 30 Minutes</h2>
+                    <p>Get some exercise, whether it's a workout or a walk!</p>
+                    <div class="quest-meta">
+                        <span class="difficulty"><img src="images/icon-difficulty-medium.png" alt="">Medium</span>
+                        <span>|</span>
+                        <span><img src="images/icon-xp-star.png" alt="">75 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check">
+                <div class="quest-due">
+                    <img src="images/icon-calendar.png" alt="">
+                    Due: Apr 26
+                </div>
+            </div>
+            <div class="quest-card">
+                <img class="quest-shield" src="images/quest-shield-broom.png" alt="Book Logo">
+                <div class="quest-info">
+                    <h2 class="task-title">Clean Your Room</h2>
+                    <p>Tidy up your space and get organized</p>
+                    <div class="quest-meta">
+                        <span class="difficulty"><img src="images/icon-difficulty-hard.png" alt="">Hard</span>
+                        <span>|</span>
+                        <span><img src="images/icon-xp-star.png" alt="">100 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check">
+                <div class="quest-due">
+                    <img src="images/icon-calendar.png" alt="">
+                    Due: Apr 27
+                </div>
+            </div>
+            <div class="quest-card quest-card-completed">
+                <img class="quest-shield" src="images/quest-shield-complete.png" alt="Book Logo">
+                <div class="quest-info">
+                    <h2 class="task-title">Make an Epic Website</h2>
+                    <p>Make your website for WDD130, don't cut corners or it won't be as cool!</p>
+                    <div class="quest-meta">
+                        <span class="difficulty"><img src="images/icon-difficulty-hard.png" alt="">Hard</span>
+                        <span>|</span>
+                        <span><img src="images/icon-xp-star.png" alt="">100% (Hopefully)</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check" checked>
+                <div class="quest-due">
+                    <img src="images/icon-calendar.png" alt="">
+                    Completed: Dec 9
+                </div>
+            </div>
+        </section>
+     
+        <section class="progress">
+            <div class="stat-card progress-card">
+                <div class="level-badge">
+                    <span>Level</span>
+                    <strong>5</strong>
+                </div>
+                <div class="progress-info">
+                    <h3>Your Progress</h3>
+                    <p>250 / 500 XP</p>
+                
+                    <div class="xp-bar">
+                        <div class="xp-fill"></div> <!--AI helped me figure out how to replace the images I don't have-->
+                    </div>
+                </div>
+            </div>
+            <div class="stat-card quest-stats">
+                <h3>Quest Stats</h3>
+                <p><img src="images/icon-check.png" alt="">1/4 Quests Completed</p>
+                <p><img src="images/icon-trophy.png" alt="">1 Achievement(s) Unlocked</p>
+            </div>
+            <div class="stat-card motivation">
+                <h3>Keep going, Adventurer!</h3>
+                <p>Great progress on your quests!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="menu">
+            <img class="logo" src="images/questlog-logo-emblem.png" alt="">
+            <h1>QuestLog</h1>
+            <div class="footer-links">
+                <a href="#"> Home</a>
+                <span> | </span>
+                <a href="#">Quest Journal</a>
+                <span> | </span>
+                <a href="#">Achievements</a>
+                <span> | </span>
+                <a href="#">Profile</a>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-twitch"></i></a>
+            </div>
+        </nav>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuestLog | Quest Journal</title>
+
+    <!-- Fonts: Alegreya for headings, Crimson Pro for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Crimson+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome: gives us the icons (house, trophy, star, etc.) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAV ========== -->
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="QuestLog logo">
+            <span>QuestLog</span>
+        </a>
+        <nav>
+            <a href="index.html"><img class="icon" src="images/icon-home.png" alt=""> Home</a>
+            <a href="journal.html" class="active"><img class="icon" src="images/icon-journal.png" alt=""> Quest Journal</a>
+            <a href="achievements.html"><img class="icon" src="images/icon-trophy.png" alt=""> Achievements</a>
+            <a href="profile.html"><img class="icon" src="images/icon-profile.png" alt=""> Profile</a>
+        </nav>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+        <div class="hero-banner">
+            <h1>Your Quest Journal</h1>
+            <p>Track your quests, complete your goals, and earn rewards!</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- ========== TABS + ADD BUTTON ========== -->
+        <div class="toolbar">
+            <div class="tabs">
+                <a href="#" class="tab active"><i class="fa-solid fa-star"></i> Active Quests</a>
+                <a href="#" class="tab"><i class="fa-solid fa-check"></i> Completed Quests</a>
+                <a href="#" class="tab"><i class="fa-solid fa-chart-simple"></i> All Quests</a>
+            </div>
+            <a href="#" class="btn-add"><i class="fa-solid fa-plus"></i> Add New Quest</a>
+        </div>
+
+        <!-- ========== QUEST LIST ========== -->
+        <section class="quest-list">
+
+            <article class="quest">
+                <div class="ribbon ribbon-green"><i class="fa-solid fa-book-open"></i></div>
+                <div class="quest-info">
+                    <h2>Finish Math Homework</h2>
+                    <p>Complete your math homework for this week.</p>
+                    <div class="quest-meta">
+                        <span><span class="dot easy"></span>Easy</span>
+                        <span class="sep">|</span>
+                        <span><img class="icon-sm" src="images/icon-star.png" alt=""> 50 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check" aria-label="Mark Finish Math Homework complete">
+                <div class="quest-due"><i class="fa-regular fa-calendar-days"></i> Due: Apr 25</div>
+            </article>
+
+            <article class="quest">
+                <div class="ribbon ribbon-red"><i class="fa-solid fa-dumbbell"></i></div>
+                <div class="quest-info">
+                    <h2>Exercise for 30 Minutes</h2>
+                    <p>Get some exercise, whether it's a workout or a walk!</p>
+                    <div class="quest-meta">
+                        <span><span class="dot medium"></span>Medium</span>
+                        <span class="sep">|</span>
+                        <span><img class="icon-sm" src="images/icon-star.png" alt=""> 75 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check" aria-label="Mark Exercise for 30 Minutes complete">
+                <div class="quest-due"><i class="fa-regular fa-calendar-days"></i> Due: Apr 26</div>
+            </article>
+
+            <article class="quest">
+                <div class="ribbon ribbon-purple"><i class="fa-solid fa-broom"></i></div>
+                <div class="quest-info">
+                    <h2>Clean Your Room</h2>
+                    <p>Tidy up your space and get organized.</p>
+                    <div class="quest-meta">
+                        <span><span class="dot hard"></span>Hard</span>
+                        <span class="sep">|</span>
+                        <span><img class="icon-sm" src="images/icon-star.png" alt=""> 100 XP</span>
+                    </div>
+                </div>
+                <input type="checkbox" class="quest-check" aria-label="Mark Clean Your Room complete">
+                <div class="quest-due"><i class="fa-regular fa-calendar-days"></i> Due: Apr 27</div>
+            </article>
+
+            <!-- Completed quest: extra "completed" class changes its look -->
+            <article class="quest completed">
+                <div class="ribbon ribbon-grey"><i class="fa-solid fa-check"></i></div>
+                <div class="quest-info">
+                    <h2>Read a Book</h2>
+                    <p>Read at least 30 pages of your current book.</p>
+                    <div class="quest-meta">
+                        <span><span class="dot easy"></span>Easy</span>
+                        <span class="sep">|</span>
+                        <span><img class="icon-sm" src="images/icon-star.png" alt=""> 50 XP</span>
+                    </div>
+                </div>
+                <div class="quest-done">
+                    <span class="stamp"><i class="fa-solid fa-check"></i> Completed</span>
+                    <small>Completed: Apr 24</small>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- ========== BOTTOM SUMMARY PANELS ========== -->
+        <section class="summary">
+
+            <div class="panel progress-panel">
+                <div class="level-badge">
+                    <div class="level-inner">
+                        <span>Level</span>
+                        <strong>5</strong>
+                    </div>
+                </div>
+                <div class="progress-info">
+                    <h3>Your Progress</h3>
+                    <p><img class="icon-sm" src="images/icon-crystal.png" alt=""> 250 / 500 XP</p>
+                    <div class="xp-bar"><div class="xp-fill" style="width: 50%;"></div></div>
+                </div>
+            </div>
+
+            <div class="panel stats-panel">
+                <h3>Quest Stats</h3>
+                <ul>
+                    <li><img class="icon" src="images/icon-scroll.png" alt=""> 1 / 4 Quests Completed</li>
+                    <li><img class="icon" src="images/icon-cup.png" alt=""> 1 Achievement Unlocked</li>
+                </ul>
+            </div>
+
+            <div class="panel encourage-panel">
+                <img class="adventurer" src="images/adventurer.png" alt="Adventurer looking at the horizon">
+                <div class="encourage-text">
+                    <h3>Keep going, Adventurer!</h3>
+                    <p>Great progress on your quests!</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="QuestLog logo">
+            <span>QuestLog</span>
+        </a>
+        <div class="footer-center">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <span class="sep">|</span>
+            <a href="journal.html">Quest Journal</a>
+            <span class="sep">|</span>
+            <a href="achievements.html">Achievements</a>
+            <span class="sep">|</span>
+            <a href="profile.html">Profile</a>
+        </div>
+        <img class="footer-crest" src="images/footer-crest.png" alt="">
+        </div>
+        <div class="socials">
+            <a href="#"><img src="images/icon-discord.png" alt="Discord"></a>
+            <a href="#"><img src="images/icon-youtube.png" alt="YouTube"></a>
+            <a href="#"><img src="images/icon-twitch.png" alt="Twitch"></a>
+        </div>
+    </footer>
+
+</body>
+</html>
