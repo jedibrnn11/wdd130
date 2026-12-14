@@ -1,0 +1,311 @@
+/* 
+Primary: #263D32
+Secondary: #E9DDBF
+Accent 1: #E9DDBF
+Accent 2: #E9DDBF
+Parchment Color: #f3e2b8
+Border for Parchment: #a07a45
+ */
+ /* I probably shouldn't have used AI's help as much as 
+   I did, but I am a lot more confident on when to use flex
+   positioning and I know a lot more about background images
+   and how to manipulate them to work as a part of the website.
+   AI did make it possible for me to design a website that seemed 
+   way out of my skill range with its little tips and tricks along 
+   the way.
+ */
+ body {
+    background-color: #263D32;
+    margin: 0;
+ }
+ header {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+ body {
+   background-color: #263D32;
+   max-width: 1500px;
+   margin: 0 auto;
+   font-family: Arial, Helvetica, sans-serif;
+ }
+ /* AI helped me with the background image */
+.hero {
+   background-image: url(images/castle-landscape-full.jpg);
+   background-size: cover;
+   background-position: center top;
+   height: 360px;
+   padding: 0;
+}
+/* AI helped me with this as well. I couldnt get the parchment to fit the text */
+.title-box {
+  background-image: url(images/parchment-panel-distressed.png);
+  background-size: 100% 100%;
+  background-color: transparent;
+  border: none;
+  width: fit-content;
+  padding: 30px 60px;
+  text-align: center;
+  color: #263D32;
+  margin-top: 30px;
+  margin-left: 50px;
+}
+.logo {
+   width: 80px;
+   height: auto;
+   margin-left: 30px;
+}
+.menu {
+   display: flex;
+   background-color: #263d32ec;
+   padding: 10px;
+   align-items: center;
+}
+.menu a {
+   display: flex;
+   align-items: center;
+   padding-left: 50px;
+   text-decoration: none;
+   color: #f3e2b8;
+   font-size: 20px;
+   gap: 8px;
+   padding: 7.5px 15px;
+   list-style: 1;
+}
+.menu a:hover {
+   background-image: url(images/parchment-panel-distressed.png);
+   background-size: 100% 100%;
+  color: #263D32;
+}
+.menu a img {
+   width: 45px;
+   height: 45px;
+   position: relative; /*I needed help making the images line up with the text*/
+   top: -2px;
+}
+.nav-links {
+   margin-left: auto;
+   display: flex;
+   gap: 40px;
+   margin-right: 30px;
+}
+.menu h1 {
+   font-size: 3em;
+   color: #f3e2b8;
+}
+.title-box h2 {
+   font-size: 2.5em;
+   line-height: 10%;
+}
+.task-links {
+   display: flex;
+   align-items: center;
+   gap: 0;
+   padding: 20px 50px;
+   margin-top: -50px; /*AI helped me use these next three lines to align the buttons*/
+   position: relative;
+   z-index: 1;
+}
+.task-links a{
+   margin: 0;
+   display: flex;
+   align-items: center;
+   gap: 0;
+   line-height: 1;
+   font-size: 18px;
+   padding: 15px 30px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   text-decoration: none;
+   color: #f3e2b8;
+   background-image: url(images/parchment-tab.png);
+   background-size: 100% 100%;
+   color: #263D32;
+   padding: 15px;
+   padding-right: 30px;
+   margin-top: 0;
+}
+.task-links a img {
+   width: 30px;
+   height: 30px;
+}
+.task-links a:hover {
+   background-image: url(images/add-quest-button.png);
+   background-size: 100% 100%;
+   color: #f3e2b8;
+}
+.task-links a.right-img {
+   background-image: url(images/add-quest-button.png);
+   color: #f3e2b8;
+   margin-left: auto; /*AI helped here, didnt know it was a thing*/
+}
+.task-links a.right-img:hover {
+   background-image: url(images/parchment-tab.png);
+   background-size: 100% 100%;
+   color: #263D32;
+}
+main {
+   background-image: url(images/tileable-paper-background.jpg);
+   background-repeat: repeat;
+   background-size: 400px;
+   padding-bottom: 40px;
+   display: flow-root; /*had a headache trying to get that sent backwards, AI for the win*/
+
+}
+.tasks {
+   padding: 0 50px;
+   display: flex;
+   flex-direction: column; /*AI helped figure out how to stack tasks on top of each other*/
+   gap: 15px;
+}
+.quest-card {
+   /* background-image: url(images/parchment-tab.png);
+   background-size: 104% 103%;
+   background-position: left bottom; */
+   background-color: #e9cf8f;
+   border: 3px solid #a07a45;
+   border-radius: 8px;
+   corner-shape: notch;
+   display: flex;
+   align-items: center;
+   gap: 30px;
+   padding: 15px 40px;
+   color: #263D32;
+}
+.quest-shield {
+   width: 90px;
+   height: auto;
+}
+.quest-info {
+   flex: 1; /*AI help again, takes the items and pushes them to the right*/
+}
+.quest-info h2 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   margin: 0 0 5px 0;
+}
+.quest-info p {
+   margin: 0 0 8px 0; /*Really learning how to align items without a grid, i cant tell if it is harder or easier*/
+}
+.quest-meta {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+}
+.quest-meta span {
+   display: flex;
+   align-items: center;
+   gap: 5px;
+}
+.quest-meta img{
+   width: 25px;
+   height: 25px;
+}
+.quest-check {
+   width: 35px;
+   height: 35px;
+}
+.quest-due {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   padding-left: 30px;
+   border-left: 2px solid #a07a45; /*Very creative way to make a line if you ask me*/
+   font-weight: bold;
+}
+.quest-due img {
+   width: 50px;
+   height: 50px;
+}
+.quest-card-completed {
+   opacity: 0.6;
+}
+footer {
+   font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.footer-links {
+   display: flex;
+   align-items: center;
+   margin: 0 auto;
+}
+.footer-links span {
+   color: #f3e2b8;
+   font-size: 30px;
+   font-weight: 100;
+}
+.socials {
+   display: flex;
+   font-size: 32px;
+}
+.progress {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 20px;
+   padding: 30px 50px 0;
+}
+.stat-card {
+   background-color: #e9cf8f;
+   border: 3px solid #a07a45;
+   border-radius: 8px;
+   corner-shape: notch;
+   padding: 15px 25px;
+   color: #263D32;
+}
+.stat-card h3 {
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: 22px;
+   margin: 0 0 10px 0;
+}
+.stat-card p {
+   margin: 5px 0;
+}
+.progress-card {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+.progress-info {
+   flex: 1;
+}
+.level-badge {
+   width: 80px;
+   height: 90px;
+   background-color: #263D32;
+   color: #f3e2b8;
+   clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); /*AI to the rescue, the following lines are not my own, I wish I knew how to do this*/
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.level-badge strong {
+   font-size: 32px;
+}
+.xp-bar {
+   height: 16px;
+   background-color: #f3e2b8;
+   border: 2px solid #a07a45;
+   border-radius: 10px;
+   overflow: hidden;
+}
+.xp-fill {
+   width: 50%;
+   height: 100%;
+   background-color: #3c7a3a;
+}
+.quest-stats p {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+}
+.quest-stats img {
+   width: 28px;
+   height: 28px;
+}
+.motivation {
+   background-image: url(images/adventurer-vignette.png);
+   background-size: cover;
+   background-position: left center;
+   text-align: right;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   min-height: 120px;
+}
